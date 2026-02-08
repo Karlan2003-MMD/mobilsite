@@ -1,0 +1,16 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../../../../Luckiest_Guy 2"
+	},
+	{
+		"path": "../fonts"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "mobilsite"
+  }
+}

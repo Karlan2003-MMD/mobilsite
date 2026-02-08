@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": "."
+	},
+	{
+		"path": "../../../../../Downloads/webfontkit-20260208-150423/fonts"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "mobilsite"
+  }
+}

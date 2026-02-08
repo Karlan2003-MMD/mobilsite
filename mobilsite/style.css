@@ -1,0 +1,182 @@
+/*********************** Reset ************************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*********************** fonts ************************/
+
+/*********************** farver ************************/
+
+.color1 {
+  color: #2c73d2;
+}
+
+.color2 {
+  color: #ffbc5d;
+}
+
+.color3 {
+  color: #f58465;
+}
+
+.color4 {
+  color: #453167;
+}
+
+.color5 {
+  color: #a47de5;
+}
+
+.color6 {
+  color: #cb5a72;
+}
+main {
+  margin: 15px 40px;
+  padding: 5px;
+  letter-spacing: 0.8px;
+}
+
+h1 {
+  @font-face {
+    font-family: "Lobster", sans-serif;
+    src: url(/fonts/lobster-regular.woff) format("woff");
+    src: url(/fonts/lobster-regular.woff2) format("woff2");
+  }
+  color: #cb5a72;
+  font-size: 3rem;
+  font-family: "Lobster", sans-serif;
+  font-style: normal;
+  margin-block: 2rem 1rem;
+  padding: 7px;
+}
+.øverst {
+  background-color: blanchedalmond;
+  margin: 4px 0px;
+  padding: 5px;
+}
+main {
+  background-color: #d5c3cd;
+  margin: 0;
+}
+.Overskrift {
+  color: #453167;
+}
+
+.Overskrift {
+  background-color: cornsilk;
+  margin: 1px;
+}
+.Forside {
+  color: #453167;
+}
+.Forside {
+  background-color: bisque;
+  margin: 1px;
+}
+.bund {
+  color: #f58465;
+}
+h2 {
+  @font-face {
+    font-family: "Luckiest Guy";
+    src: url(/fonts/luckiestguy-regular.woff) format("woff");
+    src: url(/fonts/luckiestguy-regular.woff2) format("woff2");
+  }
+  color: #453167;
+  font-size: 2.5rem;
+  font-family: "Lobster", sans-serif;
+  font-style: normal;
+  margin-block: 2rem 1rem;
+  padding: 5px;
+  background-color: bisque;
+}
+.Overskrift {
+  color: #453167;
+}
+.Overskrift {
+  background-color: cornsilk;
+}
+.Forside {
+  color: #453167;
+}
+.Forside {
+  background-color: bisque;
+}
+.bund {
+  color: #f58465;
+}
+.Overskrift {
+  color: #453167;
+}
+.Overskrift {
+  background-color: cornsilk;
+}
+.Forside2 {
+  color: #453167;
+}
+.Forside2 {
+  background-color: bisque;
+}
+.bund {
+  color: #f58465;
+}
+h3 {
+  color: #ffbc5d;
+  font-size: 30px;
+  font-family: "Lobster", sans-serif;
+  font-weight: lighter;
+  margin-block: 2rem 0.5rem;
+}
+.Forside2 {
+  color: #453167;
+}
+.Forside2 {
+  background-color: bisque;
+}
+
+.Forside3 {
+  color: #453167;
+}
+.Forside3 {
+  background-color: bisque;
+}
+.bund {
+  color: #f58465;
+}
+.Overskrift {
+  color: #453167;
+}
+.Overskrift {
+  background-color: cornsilk;
+}
+.undertitel {
+  color: #cb5a72;
+}
+.Forside4 {
+  color: #453167;
+}
+.Forside4 {
+  background-color: bisque;
+}
+.bund {
+  color: #f58465;
+}
+.Overskrift {
+  color: #453167;
+}
+.Forside5 {
+  background-color: bisque;
+}
+.bund {
+  color: #f58465;
+  margin: 0px;
+  padding: 5px;
+}
